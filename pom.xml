@@ -52,7 +52,7 @@
        - both. The version is great for humans, the digest great for
        - pinning the version properly
       -->
-    <quarkus.jib.base-jvm-image>registry.access.redhat.com/ubi9/openjdk-25-runtime:1.24-6@sha256:b753ec2199c2871282009c1c48dfe11f750c2ac1cfe6acb7c98cd7c75d8c5de7</quarkus.jib.base-jvm-image>
+    <quarkus.jib.base-jvm-image>registry.access.redhat.com/ubi9/openjdk-25-runtime:1.24-7@sha256:f9ad77f15207f037057f111c7a4b7e9e21885a4cdf74086b11783b85b837cabf</quarkus.jib.base-jvm-image>
   </properties>
 
   <dependencyManagement>
